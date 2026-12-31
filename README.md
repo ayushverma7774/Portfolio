@@ -1,6 +1,22 @@
 # Ayush Verma: portfolio
 
+**Live site: https://ayushverma7774.github.io/Portfolio/**
+
+[![The opening screen: text writes itself out beside a portrait while a landscape of light moves behind it](docs/screenshots/preview.webp)](https://ayushverma7774.github.io/Portfolio/)
+
 A single-page portfolio in HTML, CSS and vanilla JavaScript, built with Vite. No frameworks or runtime dependencies.
+
+## Screenshots
+
+| Achievements | Projects |
+| --- | --- |
+| ![Hackathon award cards on a blue background](docs/screenshots/achievements.webp) | ![Project section with a working calculator demo](docs/screenshots/projects.webp) |
+
+![Skills section, listing each skill with where it was used or learned](docs/screenshots/skills.webp)
+
+### On a phone
+
+![Three phone screens: the introduction, the portrait and the achievements](docs/screenshots/mobile.webp)
 
 ## Run it
 
@@ -62,6 +78,14 @@ The hero uses a cut-out: a square photo with a transparent background. Save the 
 | `js/stream.js` | Text that streams in, and the hero questions (answers are prewritten in `data/site.js`) |
 | `js/cursor.js` | Custom cursor and floating characters, for mouse users |
 | `js/motion.js` | Pause button and the reduced-motion setting |
+
+### Update the pictures in this README
+
+They are in `docs/screenshots/`. Save a new picture over the old one with the same name, or add another with:
+
+```markdown
+![What the picture shows](docs/screenshots/file-name.webp)
+```
 
 ## Deploy
 

@@ -39,15 +39,15 @@ export const projects = [
   {
     name: 'My 2025 portfolio',
     summary:
-      'The site this one replaces: a single page in plain HTML and CSS.',
-    tech: ['HTML', 'CSS'],
+      'The site this one replaces: a single-page portfolio I made in 2025.',
+    tech: [],
     // The old site lives on in its own branch now that this one uses the repo
     repo: 'https://github.com/ayushverma7774/Portfolio/tree/2025-version',
     image: {
       src: './assets/images/projects/portfolio-2025.webp',
       alt: 'Screenshot of my earlier portfolio, with an orange banner reading “Hello, I’m Ayush Verma”',
       width: 1200,
-      height: 750,
+      height: 372,
     },
     size: 'wide',
   },

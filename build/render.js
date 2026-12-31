@@ -23,7 +23,7 @@ const project = (p) => `
   <div class="project-text">
     <h3>${esc(p.name)}</h3>
     <p>${esc(p.summary)}</p>
-    <ul class="tech" aria-label="Technologies">${p.tech.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+    ${p.tech.length ? `<ul class="tech" aria-label="Technologies">${p.tech.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
     <p class="project-links">
       <a class="link" href="${esc(p.repo)}" ${ext}>View code<span class="sr-only"> for ${esc(p.name)}</span>${newTab}</a>
       ${p.live ? `<a class="link" href="${esc(p.live)}" ${ext}>Visit site<span class="sr-only">: ${esc(p.name)}</span>${newTab}</a>` : ''}
