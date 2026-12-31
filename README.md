@@ -4,7 +4,7 @@
 
 [![The opening screen: text writes itself out beside a portrait while a landscape of light moves behind it](docs/screenshots/preview.webp)](https://ayushverma7774.github.io/Portfolio/)
 
-A single-page portfolio in HTML, CSS and vanilla JavaScript, built with Vite. No frameworks or runtime dependencies.
+My personal portfolio: projects, achievements, certifications and skills on a single page.
 
 ## Screenshots
 
