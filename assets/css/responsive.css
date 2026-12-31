@@ -1,0 +1,54 @@
+@media (max-width: 1000px) {
+  .skill-row { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; }
+  .site-footer .wrap { grid-template-columns: 1fr; }
+}
+
+/* Menu button replaces the inline navigation */
+@media (max-width: 900px) {
+  .menu-button { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; padding: 0 4px 0 12px; background: none; border: 0; font-weight: 650; }
+  .bars, .bars::before { display: block; width: 24px; height: 2px; background: currentColor; }
+  .bars { position: relative; transform: translateY(-4px); }
+  .bars::before { content: ''; position: absolute; top: 8px; }
+  [aria-expanded='true'] .bars { transform: rotate(45deg); }
+  [aria-expanded='true'] .bars::before { top: 0; transform: rotate(-90deg); }
+
+  .site-header nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100dvh - 72px); overflow-y: auto; padding: 8px var(--gutter) 28px; background: var(--bg); border-bottom: 1px solid var(--line); visibility: hidden; opacity: 0; transform: translateY(-10px); }
+  .site-header nav.is-open { visibility: visible; opacity: 1; transform: none; }
+  .site-header nav a:not(.button) { padding-block: 14px; font-size: 1.25rem; font-weight: 600; border-bottom: 1px solid var(--line); }
+  .site-header nav .button { margin-top: 22px; }
+  .site-header.menu-open { background: var(--bg); }
+  /* Without JavaScript the links stay reachable from the footer */
+}
+
+/* Portrait moves above the headline */
+@media (max-width: 900px) {
+  .hero { min-height: 0; }
+  .hero-grid { grid-template-columns: 1fr; padding-top: 100px; }
+  .hero-text { padding-bottom: 12px; }
+  .portrait { width: min(78vw, 360px); justify-self: center; }
+  .landscape { -webkit-mask: linear-gradient(rgb(0 0 0 / 0.35), #000 70%); mask: linear-gradient(rgb(0 0 0 / 0.35), #000 70%); }
+  .interests ul, .certs { grid-template-columns: 1fr; }
+  h1 { font-size: clamp(1.5rem, 8.5vw, 4.25rem); }
+  .contact h2 { font-size: 8.5vw; }
+  .role { font-size: 0.9375rem; }
+  .awards, .project-grid, .project-wide, .contact-grid { grid-template-columns: 1fr; }
+  .profiles { grid-template-columns: 1fr; gap: 16px; }
+  .profiles .icon { margin-bottom: 18px; }
+  .visual-api, .visual-schema { min-height: 0; }
+}
+
+@media (max-width: 560px) {
+  .skill-row ul { grid-template-columns: 1fr 1fr; }
+  .actions .button { flex: 1 1 100%; }
+  .visual-api td { padding-right: 8px; }
+  .visual-api td:last-child { font-size: 0.9375rem; }
+}
+
+/* Keep the hero buttons and icons on one line on small laptops */
+@media (min-width: 901px) and (max-width: 1120px) {
+  .role { font-size: 0.9375rem; }
+  .hero .actions { gap: 8px; }
+  .hero .button { padding-inline: 14px; }
+  .hero .icon-link { width: 40px; }
+}

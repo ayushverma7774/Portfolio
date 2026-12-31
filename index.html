@@ -1,110 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="https://ayushverma7774.github.io/Portfolio/style.css">
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ayush Verma | Computer Science Undergraduate and Developer</title>
+  <meta name="description" content="Portfolio of Ayush Verma, a second-year B.Tech Computer Science undergraduate at KIET Ghaziabad interested in app development, Gen AI and machine learning. Projects, skills and hackathon recognition from Developer Night 2.0 and Build for Bharat 2026.">
+  <meta name="theme-color" content="#131619">
+  <link rel="canonical" href="{{url}}/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ayush Verma | Computer Science Undergraduate and Developer">
+  <meta property="og:description" content="Projects, skills and hackathon recognition from a second-year Computer Science undergraduate at KIET Ghaziabad.">
+  <meta property="og:url" content="{{url}}/">
+  <meta property="og:image" content="{{url}}/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portrait of Ayush Verma beside his name">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="stylesheet" href="./assets/css/responsive.css">
+  <link rel="stylesheet" href="./assets/css/animations.css">
+  <script type="application/ld+json">{{person}}</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Header / Navigation -->
-    <header>
-        <h1 class="logo">MyPortfolio</h1>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Profiles</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+  <header class="site-header" id="top">
+    <div class="wrap">
+      <a class="wordmark" href="#home">Ayush Verma</a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="menu-label">Menu</span><span class="bars" aria-hidden="true"></span></button>
+      <nav id="site-nav" aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="button button-small" href="#contact">Let’s Connect</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <h2>Hello, I'm <span>AYUSH VERMA</span></h2>
-        <p>A Frontend Web Developer</p>
-        <a href="#projects" class="btn">View My Work</a>
-        
-        
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <h2>About Me</h2>
-        <p>
-            I am a passionate web developer who loves creating clean, responsive
-            and user-friendly websites using only HTML and CSS.
-        </p>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="skills">
-        <h2>My Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Java Script</li>
-            <li>Word Press</li>
-            <li>C</li>
-            <li>C++</li>
-            <li>Python</li>
-            <li>MySQL</li>
-        </ul>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="projects">
-        <h2>Profile Links</h2>
-
-        <div class="project-container">
-
-            <div class="project-card">
-                <h3>Linkedin Profile</h3>
-                <a href="https://www.linkedin.com/in/ayush-verma-16233b39a?utm_source=share_via&utm_content=profile&utm_medium=member_android">Click Here</a>
-            </div>
-
-            <div class="project-card">
-                <h3>GitHub Profile</h3>
-                <a href="https://github.com/ayushverma7774?tab=overview&from=2026-01-01&to=2026-01-31">Click Here</a>
-            </div>
-
-            <div class="project-card">
-                <h3>LeetCode Profile</h3>
-                <a href="https://leetcode.com/u/the_ayush_verma_077/">Click Here</a>
-            </div>
-
+  <main id="main" tabindex="-1">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <canvas class="landscape" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="role">Computer Science Undergraduate · App Developer · AI/ML Enthusiast</p>
+          <h1 id="hero-title"><span>Building ideas</span> <span>into digital</span> <span>reality.</span></h1>
+          {{answers}}
+          <div class="actions">
+            <a class="button" href="#projects">Explore My Work</a>
+            <a class="button button-ghost" href="#contact">Connect With Me</a>
+            <a class="icon-link" href="{{github}}" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">{{githubIcon}}</a>
+            <a class="icon-link" href="{{linkedin}}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">{{linkedinIcon}}</a>
+          </div>
         </div>
+        <div class="portrait">
+          <img src="./assets/images/ayush-verma-cutout.webp" srcset="./assets/images/ayush-verma-cutout-640.webp 640w, ./assets/images/ayush-verma-cutout.webp 1024w" sizes="(max-width: 900px) 380px, 570px" width="1024" height="1024" alt="Portrait of Ayush Verma" fetchpriority="high">
+        </div>
+      </div>
+      <div class="honours">
+        <div class="wrap">
+          <ul aria-label="Highlights">{{honours}}<li><b>AWS</b> Certified Cloud Practitioner</li></ul>
+          <button class="motion-toggle" type="button" hidden>Pause motion</button>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact -->
-    <section id="contact" class="contact">
-        <h2>Contact Me</h2>
-
-        <form>
-            <label>Name</label>
-            <input type="text" placeholder="Enter your name">
-
-            <label>Email</label>
-            <input type="email" placeholder="Enter your email">
-
-            <label>Message</label>
-            <textarea placeholder="Your message"></textarea>
-
-            <button type="submit">Send Message</button>
-        </form>
+    <section class="band about" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div data-reveal>
+          <h2 id="about-title">About me</h2>
+          <p class="big">I’m pursuing a B.Tech in Computer Science and I’m in my second year at KIET Group of Institutions, Ghaziabad.</p>
+          <p>Mobile app development is where I build, Gen AI and machine learning are what I’m curious about, and C++ is how I practise problem solving. Hackathons have given me the chance to collaborate with others and apply what I know.</p>
+          <h3>Experience</h3>
+          {{experience}}
+          <h3>What I’m focused on now</h3>
+          <ul class="focus">{{focus}}</ul>
+        </div>
+        <div class="education" data-reveal>
+          <h3>Education</h3>
+          <dl>{{education}}</dl>
+          <h3>Languages</h3>
+          <dl>{{languages}}</dl>
+        </div>
+      </div>
+      <div class="wrap interests">
+        <h2>What I’m into</h2>
+        <ul>{{interests}}</ul>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2025 AYUSH VERMA | All Rights Reserved</p>
-    </footer>
+    <section class="band achievements" id="achievements" aria-labelledby="achievements-title">
+      <div class="wrap">
+        <h2 id="achievements-title">Achievements</h2>
+        <div class="awards">{{achievements}}</div>
+        <ul class="badges" aria-label="Coding badges">{{badges}}</ul>
+        <h2 class="certs-title">Certifications</h2>
+        <ul class="certs">{{certifications}}</ul>
+      </div>
+    </section>
 
+    <section class="band projects" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="projects-title">Selected work</h2>
+          <p>Coursework and personal builds. The code for each one is public on GitHub.</p>
+        </div>
+        <div class="project-grid">{{projects}}</div>
+      </div>
+    </section>
+
+    <section class="band skills" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="skills-title">Skills</h2>
+          <p>Each one is listed with where I’ve used or learned it.</p>
+        </div>
+        <div class="skill-list">{{skills}}</div>
+
+        <h2 class="profiles-title" id="profiles-title">Coding profiles</h2>
+        <ul class="profiles" aria-labelledby="profiles-title">{{profiles}}</ul>
+      </div>
+    </section>
+
+    <section class="band contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Let’s build something meaningful.</h2>
+        <div class="contact-grid">
+          <p class="big">Have an idea, an opportunity, or a project worth exploring? I’d be happy to connect.</p>
+          <ul>
+            <li><a href="{{linkedin}}" target="_blank" rel="noopener noreferrer">{{linkedinIcon}}LinkedIn<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href="{{github}}" target="_blank" rel="noopener noreferrer">{{githubIcon}}GitHub<span class="sr-only"> (opens in a new tab)</span></a></li>
+            <li>{{email}}</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <a class="wordmark" href="#home">Ayush Verma</a>
+        <p>Computer Science Undergraduate · Developer</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="{{github}}" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+        <a href="{{linkedin}}" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+      </nav>
+      <p class="colophon">© <span id="year">{{year}}</span> Ayush Verma. Built with curiosity and code.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
 </body>
 </html>
-
-
-
-
-

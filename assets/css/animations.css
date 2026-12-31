@@ -1,0 +1,33 @@
+/* Motion only runs for people who have not asked for less of it.
+   Scroll reveals move content but never hide it. */
+@media (prefers-reduced-motion: no-preference) {
+  .button, .icon-link, .link, .profiles a, .keys button, .site-header { transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.25s var(--ease), translate 0.25s var(--ease); }
+  .button:active, .keys button:active { transform: scale(0.95); }
+  .profiles .icon, .ribbon, .visual-image img { transition: transform 0.5s var(--ease); }
+  .bars, .bars::before { transition: transform 0.25s var(--ease), top 0.25s; }
+  .site-header nav { transition: none; }
+
+  /* Hold the opening text for js/stream.js. It appears anyway if the script never runs. */
+  .motion h1, .motion .answer-text { animation: hold 3s step-end; }
+
+  .will-reveal { transform: translateY(36px); }
+  .will-reveal.is-in { transform: none; transition: transform 0.8s var(--ease); }
+
+  .award, .award.will-reveal.is-in { transform: var(--tilt, none); transition: transform 0.25s ease-out; }
+  .award.will-reveal:not(.is-in) { transform: translateY(36px); }
+  .questions button { transition: background-color 0.2s, border-color 0.2s, color 0.2s; }
+
+  @media (hover: hover) {
+    .award:hover .ribbon { transform: rotate(-8deg) scale(1.08); }
+    .profiles a:hover .icon { transform: translateY(-4px); }
+    .project:hover .visual-image img { transform: scale(1.025); }
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (max-width: 900px) {
+  .site-header nav { transition: opacity 0.2s, transform 0.25s var(--ease), visibility 0.2s; }
+}
+@keyframes hold { from, to { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
